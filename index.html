@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>wandr. — Philippine Travel Planner</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    /* Header */
+    header {
+      background: #1B4DFF;
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 56px;
+      font-weight: 900;
+      letter-spacing: -2px;
+    }
+    header h1 span { color: #38EDAC; }
+    header p {
+      font-size: 20px;
+      margin-top: 12px;
+      opacity: 0.85;
+    }
+    .download-btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #38EDAC;
+      color: #0f172a;
+      padding: 16px 40px;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .download-btn:hover { background: #2dd4a0; }
+
+    /* Features */
+    .features {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .features h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #1B4DFF;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card .icon { font-size: 36px; margin-bottom: 14px; }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: #0f172a; }
+    .card p { font-size: 14px; color: #64748b; line-height: 1.6; }
+
+    /* About */
+    .about {
+      background: #0f172a;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .about h2 { font-size: 28px; margin-bottom: 16px; }
+    .about p { font-size: 16px; opacity: 0.75; max-width: 600px; margin: 0 auto; line-height: 1.8; }
+
+    /* Privacy */
+    .privacy {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .privacy h2 { font-size: 28px; margin-bottom: 20px; color: #1B4DFF; }
+    .privacy h3 { font-size: 18px; margin: 24px 0 10px; }
+    .privacy p, .privacy ul { font-size: 15px; color: #475569; line-height: 1.8; }
+    .privacy ul { padding-left: 24px; }
+
+    /* Footer */
+    footer {
+      background: #1B4DFF;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    footer a { color: #38EDAC; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>wandr<span>.</span></h1>
+    <p>Philippine Travel Planner — Plan smarter. Travel better.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.cookies.wandr"
+       class="download-btn">
+      ▶ Download on Google Play
+    </a>
+  </header>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Everything a Filipino traveler needs</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>AI Itinerary Generator</h3>
+        <p>Generate a full day-by-day itinerary instantly. Works 100% offline — no roaming needed abroad.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💰</div>
+        <h3>Budget in Philippine Peso</h3>
+        <p>Track accommodation, food, transport, and flights. See your grand total including flight costs.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛂</div>
+        <h3>Wandr Check</h3>
+        <p>Visa and entry requirements for all 19 destinations — built specifically for Filipino passport holders.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧳</div>
+        <h3>Smart Packing List</h3>
+        <p>Auto-generated packing list tailored to your destination, season, and planned activities.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💸</div>
+        <h3>Group Expense Splitter</h3>
+        <p>Log shared expenses and split costs fairly among travel buddies with minimum settlements.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✈️</div>
+        <h3>My Flights Tracker</h3>
+        <p>Log your booked flights with smart departure reminders — eTravel, check-in, and packing alerts.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏷️</div>
+        <h3>Best Deal Finder</h3>
+        <p>Compare Klook vs KKday vs direct booking to find the cheapest price for activities.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌏</div>
+        <h3>19 Destinations</h3>
+        <p>Palawan, Boracay, Siargao, Japan, Korea, Singapore, Bali, and more — 123+ curated activities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>Built for Filipino travelers 🇵🇭</h2>
+    <p>
+      wandr. is the all-in-one travel planner designed specifically for Filipinos.
+      All prices in Philippine Peso. Visa requirements for Filipino passport holders.
+      Philippine airports and local airlines included.
+      Works 100% offline — perfect for traveling abroad without roaming charges.
+    </p>
+  </section>
+
+  <!-- Privacy Policy -->
+  <section class="privacy" id="privacy">
+    <h2>Privacy Policy</h2>
+    <p>Last updated: May 2026</p>
+
+    <h3>Information We Collect</h3>
+    <p>wandr. collects the following information when you create an account:</p>
+    <ul>
+      <li>Name and email address (via Google Sign-In or Email registration)</li>
+      <li>Profile photo (from Google account, if applicable)</li>
+      <li>User ID generated by Firebase Authentication</li>
+    </ul>
+
+    <h3>How We Use Your Information</h3>
+    <ul>
+      <li>To create and manage your wandr. account</li>
+      <li>To restore your Pro subscription if you reinstall the app</li>
+      <li>To display your name and photo within the app</li>
+    </ul>
+
+    <h3>Data Storage</h3>
+    <p>
+      Your trip data (itinerary, budget, packing list, expenses) is stored locally
+      on your device using SQLite. Your account profile and subscription status are
+      stored securely in Google Firebase Firestore. We do not sell your data to
+      third parties.
+    </p>
+
+    <h3>Third-Party Services</h3>
+    <ul>
+      <li>Google Firebase — Authentication and cloud data storage</li>
+      <li>Google Play Billing — In-app purchase processing</li>
+    </ul>
+
+    <h3>Data Deletion</h3>
+    <p>
+      You can delete your account and all associated data by contacting us at
+      <a href="mailto:wandrapp@gmail.com">wandrapp@gmail.com</a>.
+      Local data can be cleared by uninstalling the app.
+    </p>
+
+    <h3>Contact Us</h3>
+    <p>
+      For privacy concerns or questions, email us at
+      <a href="mailto:wandrapp@gmail.com">wandrapp@gmail.com</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 wandr. by <strong>Cookies</strong> — Philippine Travel Planner</p>
+    <p style="margin-top:8px;">
+      <a href="#privacy">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="mailto:wandrapp@gmail.com">wandrapp@gmail.com</a> &nbsp;·&nbsp;
+      <a href="https://play.google.com/store/apps/details?id=com.cookies.wandr">Google Play</a>
+    </p>
+  </footer>
+
+</body>
+</html>
